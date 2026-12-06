@@ -1,0 +1,20 @@
+{
+  "name": "wakepy",
+  "package": "wakepy",
+  "version": "1.0.0",
+  "title": "مكتبة wakepy — مكتبة wakepy للغة APL للغة APL",
+  "description": "مكتبة wakepy للغة APL. كلمات عربية للغة APL تلف حزمة wakepy.",
+  "entry": "wakepy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wakepy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wakepy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wakepy"
+}
