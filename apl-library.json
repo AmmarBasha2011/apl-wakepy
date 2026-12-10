@@ -3,7 +3,7 @@
  "package": "wakepy",
  "version": "1.0.0",
  "title": "مكتبة wakepy للغة APL",
- "description": "مكتبة wakepy للغة APL. كلمات عربية للغة APL تلف حزمة wakepy.",
+ "description": "منع نوم الجهاز أثناء العمل بأسماء عربية: الأنماط والتحرير.",
  "entry": "wakepy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
